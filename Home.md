@@ -12,11 +12,14 @@ DuneInspector allows generating UML diagrams from DUNE source code as well as IM
 
 ## Running Examples
 * Obtain the UML (message fields) for a given IMC message: `./inspect -msg TrexToken`
+
 [[https://github.com/zepinto/DuneInspector/blob/master/examples/TrexToken.png|alt=octocat]]
 
 * Obtain the class diagram of a given DUNE task: `./inspect -task Transports.GSM`
+
 [[https://github.com/zepinto/DuneInspector/blob/master/examples/TransportsGSM2.png|alt=octocat]]
 
 * Obtain the communications diagram of a given DUNE task: `./inspect -comms Transports.GSM`
+
 [[https://github.com/zepinto/DuneInspector/blob/master/examples/TransportsGSM.png|alt=octocat]]
 

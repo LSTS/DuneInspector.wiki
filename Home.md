@@ -11,7 +11,9 @@ DuneInspector allows generating UML diagrams from DUNE source code as well as IM
 * Provided you Java 8 and GraphViz installed, you can run DuneInspector by executing the *inspect* binary simply by running: `./inspect` which will give you a list of accepted arguments.
 
 ## Running Examples
-### Obtain the UML (message fields) for a given IMC message: `./inspect -msg TrexToken`
+* Obtain the UML (message fields) for a given IMC message: `./inspect -msg TrexToken`
 [[https://github.com/zepinto/DuneInspector/blob/master/examples/TrexToken.png|alt=octocat]]
+
+* 
 
 

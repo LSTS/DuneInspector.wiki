@@ -17,4 +17,3 @@ DuneInspector allows generating UML diagrams from DUNE source code as well as IM
 * Obtain the UML of a given DUNE task: `./inspect -task Transports.GSM`
 [[https://github.com/zepinto/DuneInspector/blob/master/examples/TransportsGSM.png|alt=octocat]]
 
-
